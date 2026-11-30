@@ -8,7 +8,7 @@ cv:
     Graduate researcher working on reliability failures in generative models: citation drift, representation
     drift in structured extraction, consensus drift in evidence aggregation, and no-op drift in diffusion models.
     First-author papers at CVPR 2026, EMNLP 2026, and Findings of IJCNLP-AACL 2026, plus workshop papers at
-    NeurIPS 2025, AAAI 2026, PMLR/EAIM 2026, and ACL-affiliated WASP 2025.
+    NeurIPS 2025 (four), AAAI 2026, PMLR/EAIM 2026, and ACL-affiliated WASP 2025.
 
   social_networks:
     - network: GitHub
@@ -132,6 +132,27 @@ cv:
         publisher: NeurIPS 2025 Workshop on Recent Advances in Time Series Foundation Models
         releaseDate: 2025-12
         url: https://neurips.cc/virtual/2025/loc/san-diego/130445
+
+      - title: "Collective Data Bargaining for Fairness in Health Time Series AI"
+        authors:
+          - Gokul Srinath Seetha Ram
+        publisher: NeurIPS 2025 Workshop on Learning from Time Series for Health
+        releaseDate: 2025-12
+        url: https://neurips.cc/virtual/2025/132345
+
+      - title: "Exposing Critical Safety Failures: A Comprehensive Safety-Weighted Evaluation of LLaMA Models for Biochemical Toxicity Screening"
+        authors:
+          - Gokul Srinath Seetha Ram
+        publisher: NeurIPS 2025 Workshop on Biosecurity Safeguards for Generative AI
+        releaseDate: 2025-12
+        url: https://neurips.cc/virtual/2025/131276
+
+      - title: "Inception Inference: Nested Probabilistic Reasoning over Story Graphs from Text"
+        authors:
+          - Gokul Srinath Seetha Ram
+        publisher: NeurIPS 2025 Workshop on Structured Probabilistic Inference and Generative Modeling
+        releaseDate: 2025-12
+        url: https://neurips.cc/virtual/2025/125435
 
       - title: "Waymo's AI and Robotic Architecture: A Deep Dive with Novel Prediction Enhancements"
         authors:
