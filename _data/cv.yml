@@ -193,15 +193,11 @@ cv:
         awarder: Caltech
         summary: AI medical-records analyst.
 
-      - title: 3rd Place, Avanade Hackathon
-        date: 2025
-        awarder: Avanade
-        summary: Scam-detection tool.
-
       - title: 3rd Place, Future of Business track
         date: 2025-05
-        awarder: Cal Poly Pomona AI for a Better Future Fair and Hackathon
-        summary: Team Trio, OptiShield AI.
+        awarder: Cal Poly Pomona AI for a Better Future Fair and Hackathon 2025, sponsored by Avanade and Databricks
+        summary: OptiShield AI, an AI-powered firewall for OTP scam prevention, with Rashmi Elavazhagan and Shreyas Chaudhary (Team Trio). 239 students, 51 teams.
+        url: https://www.cpp.edu/cba/news/ai-for-a-better-future-cal-poly-pomona-hosts-transformative-hackathon-and-ai-fair.shtml
 
     Service:
       - title: Program Committee Member
