@@ -190,8 +190,9 @@ cv:
     Awards:
       - title: 3rd Place, Caltech Longevity Hackathon
         date: 2025-10
-        awarder: Caltech
-        summary: AI medical-records analyst.
+        awarder: Caltech Longevity Hackathon
+        summary: AI Medical Analyst, a weekend build that extracts text from medical PDFs and images and returns a structured summary, abnormal-value flags, and related PubMed titles.
+        url: https://hackernoon.com/we-built-an-ai-medical-analyst-in-a-weekend-at-the-caltech-longevity-hackathon
 
       - title: 3rd Place, Future of Business track
         date: 2025-05
