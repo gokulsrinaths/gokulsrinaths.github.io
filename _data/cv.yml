@@ -158,7 +158,7 @@ cv:
         summary: Autonomous AI engineering team that turns one instruction into verified code patches. Six Claude Opus 4.6 agents (router, frontend, backend, manager, detect, plan, patch) produce unified diffs that are applied via git and verified with a real build, plus a reflector that writes learnings to persistent memory. Built with Rashmi Elavazhagan for the Claude Code hackathon.
 
       - name: AI Medical Analyst
-        start_date: 2025
+        start_date: 2025-05
         summary: Weekend build at the Caltech Longevity Hackathon. Uploads medical PDFs or images, extracts text with pdf-parse and Tesseract OCR, and uses a structured LLaMA prompt to return a summary, abnormal-value flags, categories, and related PubMed titles. Next.js, Tailwind, Supabase storage, Postgres, and edge functions.
 
       - name: SimuChat
@@ -189,10 +189,10 @@ cv:
 
     Awards:
       - title: 3rd Place, Caltech Longevity Hackathon
-        date: 2025 # TODO: month (spring 2025, first edition)
-        awarder: Caltech Longevity Hackathon
-        summary: AI Medical Analyst, a weekend build that extracts text from medical PDFs and images and returns a structured summary, abnormal-value flags, and related PubMed titles.
-        url: https://hackernoon.com/we-built-an-ai-medical-analyst-in-a-weekend-at-the-caltech-longevity-hackathon
+        date: 2025-05
+        awarder: Caltech Longevity Club, first Caltech Longevity Hackathon
+        summary: AI Medical Analyst, a weekend build that extracts text from medical PDFs and images and returns a structured summary, abnormal-value flags, and related PubMed titles. Top three of 60-plus participants.
+        url: https://medium.com/@viandove/organizing-a-longevity-hackathon-at-caltech-as-a-20-y-o-sophomore-neuroscientist-cbfe56e07858
 
       - title: 3rd Place, Future of Business track
         date: 2025-05
