@@ -1,0 +1,168 @@
+---
+layout: default
+---
+{% comment %}
+  Site-local override of the al_folio_cv layout: a classic academic CV rendered from _data/cv.yml.
+  Sections: Education, Experience, Publications (grouped), Projects, Awards, Service, Skills, Interests.
+{% endcomment %}
+{% assign cv = site.data.cv.cv %}
+{% assign months = "Jan,Feb,Mar,Apr,May,Jun,Jul,Aug,Sep,Oct,Nov,Dec" | split: "," %}
+
+<style>
+  .acv { max-width: 860px; margin: 0 auto; }
+  .acv .post-header { margin-bottom: 0.5rem; }
+  .acv .acv-head { border-bottom: 2px solid var(--global-text-color); padding-bottom: 0.75rem; margin-bottom: 0.5rem; }
+  .acv .acv-head .post-title { margin-bottom: 0.25rem; }
+  .acv .acv-tag { font-size: 1.02rem; color: var(--global-text-color-light); margin: 0; }
+  .acv .acv-links { font-size: 0.92rem; margin-top: 0.4rem; }
+  .acv .acv-links a { margin-right: 0.9rem; white-space: nowrap; }
+  .acv .acv-summary { margin: 1rem 0 0.25rem; font-size: 1.02rem; }
+  .acv h2.acv-section { font-size: 1.15rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; border-bottom: 1px solid var(--global-divider-color); padding-bottom: 0.2rem; margin: 2rem 0 0.9rem; }
+  .acv h3.acv-sub { font-size: 1rem; font-weight: 600; font-style: italic; margin: 1rem 0 0.5rem; }
+  .acv .acv-entry { display: grid; grid-template-columns: 9.5rem 1fr; column-gap: 1rem; margin-bottom: 0.9rem; }
+  .acv .acv-date { color: var(--global-text-color-light); font-size: 0.92rem; padding-top: 0.15rem; white-space: nowrap; }
+  .acv .acv-body { min-width: 0; }
+  .acv .acv-title { font-weight: 700; margin: 0; }
+  .acv .acv-org { color: var(--global-text-color-light); font-style: italic; margin: 0 0 0.25rem; }
+  .acv ul.acv-list { margin: 0.2rem 0 0; padding-left: 1.1rem; }
+  .acv ul.acv-list li { margin-bottom: 0.2rem; }
+  .acv ol.acv-pubs { padding-left: 1.4rem; margin: 0; }
+  .acv ol.acv-pubs li { margin-bottom: 0.65rem; }
+  .acv ol.acv-pubs .acv-ptitle { font-weight: 600; }
+  .acv ol.acv-pubs .acv-venue { font-style: italic; }
+  .acv ol.acv-pubs .acv-meta { font-size: 0.9rem; color: var(--global-text-color-light); }
+  .acv .acv-kv { margin-bottom: 0.45rem; }
+  .acv .acv-kv b { margin-right: 0.3rem; }
+  .acv .acv-pdf { float: right; font-size: 1.6rem; }
+  @media (max-width: 575.98px) {
+    .acv .acv-entry { grid-template-columns: 1fr; }
+    .acv .acv-date { padding-top: 0; margin-bottom: 0.1rem; }
+  }
+</style>
+
+<div class="post acv">
+  <header class="post-header acv-head">
+    {% if page.cv_pdf %}
+      <a class="acv-pdf" href="{{ page.cv_pdf | relative_url }}" target="_blank" rel="noopener noreferrer" title="Download PDF">
+        <i class="fa-solid fa-file-pdf"></i>
+      </a>
+    {% endif %}
+    <h1 class="post-title">{{ cv.name }}</h1>
+    <p class="acv-tag">{{ cv.label }}</p>
+    <div class="acv-links">
+      {% if cv.email %}<a href="mailto:{{ cv.email }}">{{ cv.email }}</a>{% endif %}
+      {% for n in cv.social_networks %}
+        {% case n.network %}
+          {% when "GitHub" %}<a href="https://github.com/{{ n.username }}">GitHub</a>
+          {% when "LinkedIn" %}<a href="https://www.linkedin.com/in/{{ n.username }}">LinkedIn</a>
+          {% when "Google Scholar" %}<a href="https://scholar.google.com/citations?user={{ n.username }}">Google Scholar</a>
+          {% when "ORCID" %}<a href="https://orcid.org/{{ n.username }}">ORCID</a>
+        {% endcase %}
+      {% endfor %}
+      {% if page.cv_pdf %}<a href="{{ page.cv_pdf | relative_url }}" target="_blank" rel="noopener noreferrer">PDF</a>{% endif %}
+    </div>
+  </header>
+
+  <article>
+    {% if cv.summary %}<p class="acv-summary">{{ cv.summary }}</p>{% endif %}
+
+    {% comment %} ---------- Education ---------- {% endcomment %}
+    {% if cv.sections.Education %}
+      <h2 class="acv-section" id="education">Education</h2>
+      {% for e in cv.sections.Education %}
+        <div class="acv-entry">
+          <div class="acv-date">{% include cv_date.liquid start=e.start_date end=e.end_date %}</div>
+          <div class="acv-body">
+            <p class="acv-title">{{ e.studyType }} in {{ e.area }}</p>
+            <p class="acv-org">{% if e.url %}<a href="{{ e.url }}">{{ e.institution }}</a>{% else %}{{ e.institution }}{% endif %}{% if e.location %}, {{ e.location }}{% endif %}</p>
+            {% if e.highlights %}<ul class="acv-list">{% for h in e.highlights %}<li>{{ h | markdownify | remove: '<p>' | remove: '</p>' }}</li>{% endfor %}</ul>{% endif %}
+          </div>
+        </div>
+      {% endfor %}
+    {% endif %}
+
+    {% comment %} ---------- Experience ---------- {% endcomment %}
+    {% if cv.sections.Experience %}
+      <h2 class="acv-section" id="experience">Experience</h2>
+      {% for e in cv.sections.Experience %}
+        <div class="acv-entry">
+          <div class="acv-date">{% include cv_date.liquid start=e.start_date end=e.end_date %}</div>
+          <div class="acv-body">
+            <p class="acv-title">{{ e.position }}</p>
+            <p class="acv-org">{{ e.company }}{% if e.location %}, {{ e.location }}{% endif %}</p>
+            {% if e.highlights %}<ul class="acv-list">{% for h in e.highlights %}<li>{{ h | markdownify | remove: '<p>' | remove: '</p>' }}</li>{% endfor %}</ul>{% endif %}
+          </div>
+        </div>
+      {% endfor %}
+    {% endif %}
+
+    {% comment %} ---------- Publications ---------- {% endcomment %}
+    {% if cv.sections.Publications %}
+      <h2 class="acv-section" id="publications">Publications</h2>
+      {% assign main = "" | split: "" %}
+      {% assign other = "" | split: "" %}
+      {% for p in cv.sections.Publications %}
+        {% assign pub = p.publisher %}
+        {% if pub contains "Workshop" or pub contains "WASP" or pub contains "preprint" or pub contains "ASEE" or pub contains "PMLR" %}
+          {% assign other = other | push: p %}
+        {% else %}
+          {% assign main = main | push: p %}
+        {% endif %}
+      {% endfor %}
+      {% assign counter = 0 %}
+      {% if main.size > 0 %}
+        <h3 class="acv-sub">Conference papers</h3>
+        <ol class="acv-pubs">
+          {% for p in main %}{% include cv_pub.liquid p=p %}{% endfor %}
+        </ol>
+        {% assign counter = main.size %}
+      {% endif %}
+      {% if other.size > 0 %}
+        <h3 class="acv-sub">Workshop papers and preprints</h3>
+        <ol class="acv-pubs" start="{{ counter | plus: 1 }}">
+          {% for p in other %}{% include cv_pub.liquid p=p %}{% endfor %}
+        </ol>
+      {% endif %}
+    {% endif %}
+
+    {% comment %} ---------- Projects ---------- {% endcomment %}
+    {% if cv.sections.Projects %}
+      <h2 class="acv-section" id="projects">Selected projects and released artifacts</h2>
+      <ul class="acv-list">
+        {% for p in cv.sections.Projects %}
+          <li><b>{% if p.url %}<a href="{{ p.url }}">{{ p.name }}</a>{% else %}{{ p.name }}{% endif %}.</b> {{ p.summary | markdownify | remove: '<p>' | remove: '</p>' }}</li>
+        {% endfor %}
+      </ul>
+    {% endif %}
+
+    {% comment %} ---------- Awards ---------- {% endcomment %}
+    {% if cv.sections.Awards %}
+      <h2 class="acv-section" id="awards">Awards</h2>
+      {% for a in cv.sections.Awards %}
+        <div class="acv-entry">
+          <div class="acv-date">{% include cv_date.liquid start=a.date %}</div>
+          <div class="acv-body">
+            <p class="acv-title">{% if a.url %}<a href="{{ a.url }}">{{ a.title }}</a>{% else %}{{ a.title }}{% endif %}</p>
+            <p class="acv-org">{{ a.awarder }}</p>
+            {% if a.summary %}<p class="mb-0">{{ a.summary | markdownify | remove: '<p>' | remove: '</p>' }}</p>{% endif %}
+          </div>
+        </div>
+      {% endfor %}
+    {% endif %}
+
+    {% comment %} ---------- Service ---------- {% endcomment %}
+    {% if cv.sections.Service %}
+      <h2 class="acv-section" id="service">Service</h2>
+      <ul class="acv-list">
+        {% for s in cv.sections.Service %}<li>{{ s.bullet | markdownify | remove: '<p>' | remove: '</p>' }}</li>{% endfor %}
+      </ul>
+    {% endif %}
+
+    {% comment %} ---------- Skills and interests ---------- {% endcomment %}
+    {% if cv.sections.Skills or cv.sections.Interests %}
+      <h2 class="acv-section" id="skills">Skills and interests</h2>
+      {% for s in cv.sections.Skills %}<div class="acv-kv"><b>{{ s.name }}:</b> {{ s.keywords }}</div>{% endfor %}
+      {% for s in cv.sections.Interests %}<div class="acv-kv"><b>{{ s.name }}:</b> {{ s.keywords }}</div>{% endfor %}
+    {% endif %}
+  </article>
+</div>
