@@ -9,8 +9,8 @@ profile:
   image: prof_pic.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
-    <p>Department of Computer Science</p>
-    <p>California State Polytechnic University, Pomona</p>
+    <p>Founding Engineer, Cardinal LifeCare Consulting</p>
+    <p>Pomona, California</p>
 
 selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
