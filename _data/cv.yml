@@ -56,12 +56,14 @@ cv:
           - Ran weekly extraction-error reviews with a team that included a medical advisor, feeding directly into the Validity-Fidelity Gap study of representation drift in clinical structured extraction.
 
       - company: University of Wyoming
-        position: Volunteer Software Developer
-        location: Laramie, WY (remote)
-        start_date: "" # TODO: dates
-        end_date: ""
+        position: Volunteer Research Software Developer
+        location: Remote
+        start_date: 2025-11
+        end_date: present
         highlights:
-          - Volunteered to help build an application for the group's effector database.
+          - Building a structure-based effector discovery pipeline that classifies protein sequences and structures as known, structurally similar, or novel effectors using BLAST, TM-align, and AlphaFold (ColabFold).
+          - Designed the hosted job system (FastAPI, SQLite-backed worker, per-job tokens, rate limiting) that submits jobs over SSH to the Medicine Bow HPC cluster via Slurm, with GPU structure prediction for novel sequences.
+          - Built the Next.js front end with sequence, structure (PDB/CIF), and batch FASTA inputs against a curated database of 470 effector structures.
 
       - company: California State Polytechnic University, Pomona
         position: Research Assistant, Department of Computer Science
@@ -174,6 +176,11 @@ cv:
         url: https://github.com/gokulsrinaths/OTPShield
         start_date: 2025-05
         summary: AI-powered firewall for OTP scam prevention. Third place, Future of Business track, Cal Poly Pomona AI for a Better Future Hackathon 2025 (239 students, 51 teams).
+
+      - name: Effectors
+        url: https://github.com/gokulsrinaths/Effectors
+        start_date: 2025-11
+        summary: Structure-based effector discovery pipeline for a University of Wyoming research group. BLAST, TM-align, and ColabFold jobs run on the Medicine Bow HPC cluster through a hosted FastAPI job queue, with a Next.js interface for sequence, structure, and FASTA inputs.
 
       - name: Zero-to-Forecast and NL2TS-675
         url: https://github.com/gokulsrinaths/zero-to-forecast
