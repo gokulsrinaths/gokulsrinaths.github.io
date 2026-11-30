@@ -32,12 +32,13 @@ cv:
         highlights:
           - Research on LLM evaluation, citation reliability, structured extraction robustness, and diffusion-model drift.
 
-      - institution: "" # TODO: undergraduate institution
-        location: ""
-        area: ""
-        studyType: B.E. / B.Tech
-        start_date: ""
-        end_date: ""
+      - institution: Vellore Institute of Technology, Chennai
+        location: Chennai, India
+        url: https://chennai.vit.ac.in/
+        area: Computer Science and Engineering
+        studyType: B.Tech
+        start_date: 2019-07 # TODO: confirm years
+        end_date: 2023-05
 
     Experience:
       - company: Cardinal LifeCare Consulting
@@ -47,7 +48,7 @@ cv:
         highlights:
           - Building an ADHD study and focus app from the ground up, launching January 2027.
 
-      - company: Clinical AI company (contract)
+      - company: Pareit
         position: Contract Engineer
         start_date: 2025-11
         end_date: 2026-07 # TODO: confirm end month
