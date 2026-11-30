@@ -1,238 +1,208 @@
 cv:
   name: Gokul Srinath Seetha Ram
-  label: Founding Engineer, Cardinal LifeCare Consulting. M.S. Computer Science, Cal Poly Pomona (2025). Prospective PhD student in trustworthy generative AI.
+  label: Founding Engineer, Cardinal LifeCare Consulting. M.S. Computer Science, Cal Poly Pomona (2025). Prospective PhD student, fall 2027.
   email: s.gokulsrinath@gmail.com
   location: Pomona, California
-  image: ""
-  summary: >
-    Graduate researcher working on reliability failures in generative models: citation drift, representation
-    drift in structured extraction, consensus drift in evidence aggregation, and no-op drift in diffusion models.
-    First-author papers at CVPR 2026, EMNLP 2026, and Findings of IJCNLP-AACL 2026, plus workshop papers at
-    NeurIPS 2025 (four), AAAI 2026, PMLR/EAIM 2026, and ACL-affiliated WASP 2025.
-
+  image: ''
+  summary: 'Researcher on reliability failures in generative models, with a focus on drift: the ways models look right while quietly being wrong. First-author papers at CVPR 2026, EMNLP 2026, and Findings of IJCNLP-AACL 2026, four NeurIPS 2025 workshop papers, and a released benchmark for each study (NoOp-Bench, NL2TS-675, CitationDrift-16K). Reviewer for NeurIPS 2026.'
   social_networks:
-    - network: GitHub
-      username: gokulsrinaths
-    - network: LinkedIn
-      username: gokulsrinath
-    - network: Google Scholar
-      username: -Z__h58AAAAJ
-    - network: ORCID
-      username: 0009-0008-2063-5739
-
+  - network: GitHub
+    username: gokulsrinaths
+  - network: LinkedIn
+    username: gokulsrinath
+  - network: Google Scholar
+    username: -Z__h58AAAAJ
+  - network: ORCID
+    username: 0009-0008-2063-5739
   sections:
     Education:
-      - institution: California State Polytechnic University, Pomona
-        location: Pomona, CA
-        url: https://www.cpp.edu/
-        area: Computer Science
-        studyType: M.S.
-        start_date: 2023-08
-        end_date: 2025-05
-        highlights:
-          - Research on LLM evaluation, citation reliability, structured extraction robustness, and diffusion-model drift.
-
-      - institution: Vellore Institute of Technology, Chennai
-        location: Chennai, India
-        url: https://chennai.vit.ac.in/
-        area: Computer Science and Engineering
-        studyType: B.Tech
-        start_date: 2019-07
-        end_date: 2023-05
-
+    - institution: California State Polytechnic University, Pomona
+      location: Pomona, CA
+      url: https://www.cpp.edu/
+      area: Computer Science
+      studyType: M.S.
+      start_date: 2023-08
+      end_date: 2025-05
+      highlights:
+      - 'Independent research on LLM evaluation and reliability: citation drift, structured-extraction robustness, consensus aggregation, and diffusion-model drift.'
+      - Three first-author main-venue papers (CVPR, EMNLP, AACL Findings) grew out of this work.
+    - institution: Vellore Institute of Technology, Chennai
+      location: Chennai, India
+      url: https://chennai.vit.ac.in/
+      area: Computer Science and Engineering
+      studyType: B.Tech
+      start_date: 2019-07
+      end_date: 2023-05
     Experience:
-      - company: Cardinal LifeCare Consulting
-        position: Founding Engineer
-        start_date: 2026-09
-        end_date: present
-        highlights:
-          - Building an ADHD study and focus app from the ground up, launching January 2027.
-
-      - company: Pareit
-        position: Contract Engineer
-        start_date: 2025-11
-        end_date: 2026-07
-        highlights:
-          - Ran weekly extraction-error reviews with a team that included a medical advisor, feeding directly into the Validity-Fidelity Gap study of representation drift in clinical structured extraction.
-
-      - company: University of Wyoming, Department of Molecular Biology (Park Lab, Dr. Eunsook Park)
-        position: Volunteer Research Software Developer
-        location: Remote
-        start_date: 2025-11
-        end_date: present
-        highlights:
-          - Building a structure-based effector discovery pipeline that classifies protein sequences and structures as known, structurally similar, or novel effectors using BLAST, TM-align, and AlphaFold (ColabFold).
-          - Designed the hosted job system (FastAPI, SQLite-backed worker, per-job tokens, rate limiting) that submits jobs over SSH to the Medicine Bow HPC cluster via Slurm, with GPU structure prediction for novel sequences.
-          - Built the Next.js front end with sequence, structure (PDB/CIF), and batch FASTA inputs against a curated database of 470 effector structures.
-
-      - company: California State Polytechnic University, Pomona
-        position: Research Assistant, Department of Computer Science
-        location: Pomona, CA
-        start_date: "" # TODO
-        end_date: ""
-        highlights:
-          - Designed and ran LLM evaluation studies across the LLaMA-3.1, LLaMA-3.3, LLaMA-4, Qwen2.5, and GPT-4.1 model families.
-          - Built the NL2TS-675 benchmark, NoOp-Bench (10,000 inputs), and the Zero-to-Forecast cross-modal ensemble.
-          - Co-authored an ASEE paper on equitable autonomous-vehicle deployment with the campus autonomous-vehicle lab.
-
+    - company: Cardinal LifeCare Consulting
+      position: Founding Engineer
+      location: Remote
+      start_date: 2026-09
+      end_date: present
+      highlights:
+      - First engineering hire. Own architecture, implementation, and launch of an ADHD study and focus app, shipping January 2027.
+      - Translate clinical guidance from the founding team into product behavior and evaluation criteria.
+    - company: Pareit
+      position: Contract Engineer, Clinical AI
+      location: Remote
+      start_date: 2025-11
+      end_date: 2026-07
+      highlights:
+      - Built and maintained LLM structured-extraction pipelines over clinical documents.
+      - Ran weekly extraction-error reviews with a medical advisor. The recurring failure pattern (valid JSON, wrong content) became the Validity-Fidelity Gap study published at Findings of IJCNLP-AACL 2026.
+    - company: University of Wyoming, Department of Molecular Biology (Park Lab, Dr. Eunsook Park)
+      position: Volunteer Research Software Developer
+      location: Remote
+      start_date: 2025-11
+      end_date: present
+      highlights:
+      - Built a structure-based effector discovery pipeline (BLAST, TM-align, AlphaFold via ColabFold) that classifies protein sequences and structures as known, structurally similar, or novel effectors against 470 curated structures.
+      - Designed the hosted job system (FastAPI, SQLite-backed worker, per-job tokens, rate limiting) that submits jobs over SSH to the Medicine Bow HPC cluster through Slurm, with GPU structure prediction for novel sequences.
+      - Shipped a Next.js interface for sequence, PDB/CIF structure, and batch FASTA inputs, plus Linux deployment templates and tests.
+    - company: California State Polytechnic University, Pomona
+      position: Graduate Researcher, Department of Computer Science
+      location: Pomona, CA
+      start_date: 2023-08
+      end_date: 2025-05
+      highlights:
+      - Designed and ran LLM evaluation studies across the LLaMA-3.1, LLaMA-3.3, LLaMA-4, Qwen2.5, and GPT-4.1 model families, with multi-seed runs and bootstrap confidence intervals.
+      - Built and released the NL2TS-675 benchmark, NoOp-Bench (10,000 inputs), CitationDrift-16K, and the Zero-to-Forecast cross-modal ensemble.
+      - Co-authored an ASEE 2025 paper on equitable autonomous-vehicle deployment with the campus autonomous-vehicle lab.
     Publications:
-      - title: "The Validity-Fidelity Gap: A Controlled Study of Representation Drift in Structured Extraction Under Redundant Contexts"
-        authors:
-          - Gokul Srinath Seetha Ram
-          - Anirudh Vasudevan
-          - Rashmi Elavazhagan
-        publisher: Findings of the Association for Computational Linguistics, IJCNLP-AACL 2026
-        releaseDate: 2026-11
-        doi: 10.18653/2026.findings-aacl.107
-        url: https://aclanthology.org/2026.findings-aacl.107/
-
-      - title: "Consensus Drift: Semantic Salience Can Override Majority Evidence in LLM Aggregation"
-        authors:
-          - Gokul Srinath Seetha Ram
-          - Rashmi Elavazhagan
-          - Anirudh Vasudevan
-        publisher: Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing (EMNLP 2026)
-        releaseDate: 2026-10
-        doi: 10.18653/2026.emnlp-main.1689
-        url: https://aclanthology.org/2026.emnlp-main.1689/
-
-      - title: "The Drift Kernel: Why Diffusion Models Change Even When Told Not To"
-        authors:
-          - Gokul Srinath Seetha Ram
-          - Rashmi Elavazhagan
-        publisher: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR 2026)
-        releaseDate: 2026-06
-        url: https://openaccess.thecvf.com/content/CVPR2026/html/Ram_The_Drift_Kernel_Why_Diffusion_Models_Change_Even_When_Told_CVPR_2026_paper.html
-
-      - title: "Silence as Music: Controllable and Interpretable AI for Strategic Silence Placement"
-        authors:
-          - Gokul Srinath Seetha Ram
-        publisher: 1st International Workshop on Emerging AI Technologies for Music (EAIM 2026), PMLR 303:1-13
-        releaseDate: 2026-01
-        url: https://proceedings.mlr.press/v303/ram26a.html
-
-      - title: "When AI Cannot Reproduce Itself: Citation Drift as a Reproducibility Failure in Scientific LLMs"
-        authors:
-          - Gokul Srinath Seetha Ram
-        publisher: AAAI 2026 Workshop on Shaping Responsible Synthetic Data in the Era of Foundation Models
-        releaseDate: 2026-01
-        url: https://responsible-synthetic-data.github.io/
-
-      - title: "Citation Drift: Measuring Reference Stability in Multi-Turn LLM Conversations"
-        authors:
-          - Gokul Srinath Seetha Ram
-        publisher: Third Workshop for Artificial Intelligence for Scientific Publications (WASP), ACL
-        releaseDate: 2025-12
-        doi: 10.18653/v1/2025.wasp-main.20
-        url: https://aclanthology.org/2025.wasp-main.20/
-
-      - title: "Zero-to-Forecast: Natural Language to Time Series Prediction via Cross-Modal Ensembles"
-        authors:
-          - Gokul Srinath Seetha Ram
-        publisher: NeurIPS 2025 Workshop on Recent Advances in Time Series Foundation Models
-        releaseDate: 2025-12
-        url: https://neurips.cc/virtual/2025/loc/san-diego/130445
-
-      - title: "Collective Data Bargaining for Fairness in Health Time Series AI"
-        authors:
-          - Gokul Srinath Seetha Ram
-        publisher: NeurIPS 2025 Workshop on Learning from Time Series for Health
-        releaseDate: 2025-12
-        url: https://neurips.cc/virtual/2025/132345
-
-      - title: "Exposing Critical Safety Failures: A Comprehensive Safety-Weighted Evaluation of LLaMA Models for Biochemical Toxicity Screening"
-        authors:
-          - Gokul Srinath Seetha Ram
-        publisher: NeurIPS 2025 Workshop on Biosecurity Safeguards for Generative AI
-        releaseDate: 2025-12
-        url: https://neurips.cc/virtual/2025/131276
-
-      - title: "Inception Inference: Nested Probabilistic Reasoning over Story Graphs from Text"
-        authors:
-          - Gokul Srinath Seetha Ram
-        publisher: NeurIPS 2025 Workshop on Structured Probabilistic Inference and Generative Modeling
-        releaseDate: 2025-12
-        url: https://neurips.cc/virtual/2025/125435
-
-      - title: "Waymo's AI and Robotic Architecture: A Deep Dive with Novel Prediction Enhancements"
-        authors:
-          - Gokul Srinath Seetha Ram
-        publisher: TechRxiv preprint
-        releaseDate: 2025-05
-        doi: 10.36227/techrxiv.174742706.68651162/v1
-        url: https://doi.org/10.36227/techrxiv.174742706.68651162/v1
-
-      - title: "Toward Equitable Autonomous Vehicle Deployment"
-        authors:
-          - Gokul Srinath Seetha Ram
-          - Shreyas Chaudhary
-          - Behnam Bahr
-        publisher: 2025 ASEE Pacific Southwest Conference Proceedings
-        releaseDate: 2025-04
-        doi: 10.18260/1-2--55195
-        url: https://peer.asee.org/toward-equitable-autonomous-vehicle-deployment
-
+    - title: 'The Validity-Fidelity Gap: A Controlled Study of Representation Drift in Structured Extraction Under Redundant Contexts'
+      authors:
+      - Gokul Srinath Seetha Ram
+      - Anirudh Vasudevan
+      - Rashmi Elavazhagan
+      publisher: Findings of the Association for Computational Linguistics, IJCNLP-AACL 2026
+      releaseDate: 2026-11
+      doi: 10.18653/2026.findings-aacl.107
+      url: https://aclanthology.org/2026.findings-aacl.107/
+    - title: 'Consensus Drift: Semantic Salience Can Override Majority Evidence in LLM Aggregation'
+      authors:
+      - Gokul Srinath Seetha Ram
+      - Rashmi Elavazhagan
+      - Anirudh Vasudevan
+      publisher: Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing (EMNLP 2026)
+      releaseDate: 2026-10
+      doi: 10.18653/2026.emnlp-main.1689
+      url: https://aclanthology.org/2026.emnlp-main.1689/
+    - title: 'The Drift Kernel: Why Diffusion Models Change Even When Told Not To'
+      authors:
+      - Gokul Srinath Seetha Ram
+      - Rashmi Elavazhagan
+      publisher: IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR 2026)
+      releaseDate: 2026-06
+      url: https://openaccess.thecvf.com/content/CVPR2026/html/Ram_The_Drift_Kernel_Why_Diffusion_Models_Change_Even_When_Told_CVPR_2026_paper.html
+    - title: 'Silence as Music: Controllable and Interpretable AI for Strategic Silence Placement'
+      authors:
+      - Gokul Srinath Seetha Ram
+      publisher: 1st International Workshop on Emerging AI Technologies for Music (EAIM 2026), PMLR 303:1-13
+      releaseDate: 2026-01
+      url: https://proceedings.mlr.press/v303/ram26a.html
+    - title: 'When AI Cannot Reproduce Itself: Citation Drift as a Reproducibility Failure in Scientific LLMs'
+      authors:
+      - Gokul Srinath Seetha Ram
+      publisher: AAAI 2026 Workshop on Shaping Responsible Synthetic Data in the Era of Foundation Models
+      releaseDate: 2026-01
+      url: https://responsible-synthetic-data.github.io/
+    - title: 'Citation Drift: Measuring Reference Stability in Multi-Turn LLM Conversations'
+      authors:
+      - Gokul Srinath Seetha Ram
+      publisher: Third Workshop for Artificial Intelligence for Scientific Publications (WASP), ACL
+      releaseDate: 2025-12
+      doi: 10.18653/v1/2025.wasp-main.20
+      url: https://aclanthology.org/2025.wasp-main.20/
+    - title: 'Zero-to-Forecast: Natural Language to Time Series Prediction via Cross-Modal Ensembles'
+      authors:
+      - Gokul Srinath Seetha Ram
+      publisher: NeurIPS 2025 Workshop on Recent Advances in Time Series Foundation Models
+      releaseDate: 2025-12
+      url: https://neurips.cc/virtual/2025/loc/san-diego/130445
+    - title: Collective Data Bargaining for Fairness in Health Time Series AI
+      authors:
+      - Gokul Srinath Seetha Ram
+      publisher: NeurIPS 2025 Workshop on Learning from Time Series for Health
+      releaseDate: 2025-12
+      url: https://neurips.cc/virtual/2025/132345
+    - title: 'Exposing Critical Safety Failures: A Comprehensive Safety-Weighted Evaluation of LLaMA Models for Biochemical Toxicity Screening'
+      authors:
+      - Gokul Srinath Seetha Ram
+      publisher: NeurIPS 2025 Workshop on Biosecurity Safeguards for Generative AI
+      releaseDate: 2025-12
+      url: https://neurips.cc/virtual/2025/131276
+    - title: 'Inception Inference: Nested Probabilistic Reasoning over Story Graphs from Text'
+      authors:
+      - Gokul Srinath Seetha Ram
+      publisher: NeurIPS 2025 Workshop on Structured Probabilistic Inference and Generative Modeling
+      releaseDate: 2025-12
+      url: https://neurips.cc/virtual/2025/125435
+    - title: 'Waymo''s AI and Robotic Architecture: A Deep Dive with Novel Prediction Enhancements'
+      authors:
+      - Gokul Srinath Seetha Ram
+      publisher: TechRxiv preprint
+      releaseDate: 2025-05
+      doi: 10.36227/techrxiv.174742706.68651162/v1
+      url: https://doi.org/10.36227/techrxiv.174742706.68651162/v1
+    - title: Toward Equitable Autonomous Vehicle Deployment
+      authors:
+      - Gokul Srinath Seetha Ram
+      - Shreyas Chaudhary
+      - Behnam Bahr
+      publisher: 2025 ASEE Pacific Southwest Conference Proceedings
+      releaseDate: 2025-04
+      doi: 10.18260/1-2--55195
+      url: https://peer.asee.org/toward-equitable-autonomous-vehicle-deployment
     Projects:
-      - name: Nexus
-        url: https://github.com/rashmi-star/claude-hackathon
-        start_date: 2026
-        summary: Autonomous AI engineering team that turns one instruction into verified code patches. Six Claude Opus 4.6 agents (router, frontend, backend, manager, detect, plan, patch) produce unified diffs that are applied via git and verified with a real build, plus a reflector that writes learnings to persistent memory. Built with Rashmi Elavazhagan for the Claude Code hackathon.
-
-      - name: AI Medical Analyst
-        start_date: 2025-05
-        summary: Weekend build at the Caltech Longevity Hackathon. Uploads medical PDFs or images, extracts text with pdf-parse and Tesseract OCR, and uses a structured LLaMA prompt to return a summary, abnormal-value flags, categories, and related PubMed titles. Next.js, Tailwind, Supabase storage, Postgres, and edge functions.
-
-      - name: SimuChat
-        url: https://github.com/gokulsrinaths/Simuchat
-        start_date: 2025-05
-        summary: Multi-agent group chat simulator built at the Nous RL Environments Hackathon. LLaMA-4-Maverick agents with a real-time trust network, insight detection, and a reward system. Streamlit and terminal interfaces, JSONL logging.
-        highlights:
-          - Written up on HackerNoon as "This Is What Happens When You Lock Three AIs in a Chat Room".
-
-      - name: Installama
-        start_date: 2025-05
-        summary: Built at LlamaCon 2025, Meta's first official hackathon for the LLaMA API, run with Cerebral Valley. Triple-tapping an Instagram-style post opens a conversation that answers as the post, using the caption, tags, and Gemini Vision image analysis. Next.js, Express with SSE streaming, Supabase.
-
-      - name: OptiShield AI
-        url: https://github.com/gokulsrinaths/OTPShield
-        start_date: 2025-05
-        summary: AI-powered firewall for OTP scam prevention. Third place, Future of Business track, Cal Poly Pomona AI for a Better Future Hackathon 2025 (239 students, 51 teams).
-
-      - name: Effectors
-        url: https://github.com/gokulsrinaths/Effectors
-        start_date: 2025-11
-        summary: Structure-based effector discovery pipeline for Dr. Eunsook Park's lab in the Department of Molecular Biology, University of Wyoming. BLAST, TM-align, and ColabFold jobs run on the Medicine Bow HPC cluster through a hosted FastAPI job queue, with a Next.js interface for sequence, structure, and FASTA inputs.
-
-      - name: Zero-to-Forecast and NL2TS-675
-        url: https://github.com/gokulsrinaths/zero-to-forecast
-        start_date: 2025
-        summary: Cross-modal framework and six-domain benchmark for forecasting time series from natural-language descriptions, with a live interactive demo.
-
+    - name: NoOp-Bench and the Drift Kernel
+      url: https://github.com/gokulsrinaths/CVPR
+      start_date: '2026'
+      summary: 10,000-input benchmark and 120,000-comparison study showing that diffusion models alter images under null instructions, with drift growing quadratically in noise strength. CVPR 2026.
+    - name: CitationDrift-16K
+      url: https://github.com/gokulsrinaths/citationdrift16k
+      start_date: '2025'
+      summary: 16,000-reference corpus and metrics for measuring how LLM citations mutate or are fabricated across multi-turn conversations. WASP 2025 at ACL, with a follow-up at AAAI 2026.
+    - name: Zero-to-Forecast and NL2TS-675
+      url: https://github.com/gokulsrinaths/zero-to-forecast
+      start_date: '2025'
+      summary: Cross-modal framework and six-domain benchmark for forecasting time series from natural-language descriptions, with a live interactive demo. NeurIPS 2025 workshop.
+    - name: Effectors
+      url: https://github.com/gokulsrinaths/Effectors
+      start_date: 2025-11
+      summary: 'Structure-based effector discovery pipeline for Dr. Eunsook Park''s lab, University of Wyoming: BLAST, TM-align, and ColabFold jobs on the Medicine Bow HPC cluster behind a hosted FastAPI job queue and Next.js interface.'
+    - name: Nexus
+      url: https://github.com/rashmi-star/claude-hackathon
+      start_date: '2026'
+      summary: 'Autonomous AI engineering team: six Claude agents turn one instruction into unified diffs that are applied with git and verified with a real build. Built with Rashmi Elavazhagan for the Claude Code hackathon.'
+    - name: SimuChat
+      url: https://github.com/gokulsrinaths/Simuchat
+      start_date: 2025-05
+      summary: Multi-agent group chat simulator with a real-time trust network and insight detection, built at the Nous RL Environments Hackathon and written up on HackerNoon.
+    - name: OptiShield AI
+      url: https://github.com/gokulsrinaths/OTPShield
+      start_date: 2025-05
+      summary: AI firewall for OTP scam prevention. Third place, Future of Business track, Cal Poly Pomona AI for a Better Future Hackathon 2025.
     Awards:
-      - title: 3rd Place, Caltech Longevity Hackathon
-        date: 2025-05
-        awarder: Caltech Longevity Club, first Caltech Longevity Hackathon
-        summary: AI Medical Analyst, a weekend build that extracts text from medical PDFs and images and returns a structured summary, abnormal-value flags, and related PubMed titles. Top three of 60-plus participants.
-        url: https://medium.com/@viandove/organizing-a-longevity-hackathon-at-caltech-as-a-20-y-o-sophomore-neuroscientist-cbfe56e07858
-
-      - title: 3rd Place, Future of Business track
-        date: 2025-05
-        awarder: Cal Poly Pomona AI for a Better Future Fair and Hackathon 2025, sponsored by Avanade and Databricks
-        summary: OptiShield AI, an AI-powered firewall for OTP scam prevention, with Rashmi Elavazhagan and Shreyas Chaudhary (Team Trio). 239 students, 51 teams.
-        url: https://www.cpp.edu/cba/news/ai-for-a-better-future-cal-poly-pomona-hosts-transformative-hackathon-and-ai-fair.shtml
-
+    - title: 3rd Place, Caltech Longevity Hackathon
+      date: 2025-05
+      awarder: Caltech Longevity Club (first edition)
+      summary: AI Medical Analyst, a weekend build that extracts text from medical PDFs and images and returns a structured summary, abnormal-value flags, and related PubMed titles. Top three of 60-plus participants.
+      url: https://medium.com/@viandove/organizing-a-longevity-hackathon-at-caltech-as-a-20-y-o-sophomore-neuroscientist-cbfe56e07858
+    - title: 3rd Place, Future of Business track
+      date: 2025-05
+      awarder: Cal Poly Pomona AI for a Better Future Fair and Hackathon 2025, sponsored by Avanade and Databricks
+      summary: OptiShield AI, an AI-powered firewall for OTP scam prevention, with Rashmi Elavazhagan and Shreyas Chaudhary (Team Trio). 239 students, 51 teams.
+      url: https://www.cpp.edu/cba/news/ai-for-a-better-future-cal-poly-pomona-hosts-transformative-hackathon-and-ai-fair.shtml
     Service:
-      - bullet: "Reviewer, [NeurIPS 2026](https://neurips.cc/Conferences/2026/ProgramCommittee) main track."
-      - bullet: "Program Committee Member, [HeaLing 2026](https://healing-workshop.github.io/), 1st Workshop on Linguistic Analysis for Health, co-located with EACL 2026."
-
+    - bullet: Reviewer, [NeurIPS 2026](https://neurips.cc/Conferences/2026/ProgramCommittee) main track.
+    - bullet: Program Committee Member, [HeaLing 2026](https://healing-workshop.github.io/), 1st Workshop on Linguistic Analysis for Health, co-located with EACL 2026.
     Skills:
-      - name: Machine learning
-        keywords: Large language models, evaluation and benchmarking, structured extraction, diffusion models, time-series forecasting, multi-agent systems
-      - name: Programming
-        keywords: Python, JavaScript, TypeScript
-      - name: Tools
-        keywords: PyTorch, Hugging Face, Streamlit, Next.js, Supabase, LLaMA and Qwen model families, Git
-
+    - name: Research
+      keywords: LLM evaluation and benchmarking, reliability and drift measurement, structured extraction, diffusion models, time-series forecasting, multi-agent systems, experimental design with bootstrap confidence intervals
+    - name: Machine learning stack
+      keywords: PyTorch, Hugging Face Transformers and Diffusers, LLaMA, Qwen, GPT and Claude APIs, Stable Diffusion, scikit-learn
+    - name: Engineering
+      keywords: Python, TypeScript, JavaScript, FastAPI, Next.js, Supabase, Postgres, SQLite, Slurm and HPC job submission, Git, Linux
     Interests:
-      - name: Research
-        keywords: LLM reliability and reproducibility, interpretability, reasoning, multi-agent systems, fairness in AI
+    - name: Research interests
+      keywords: Trustworthy generative AI, LLM reliability and reproducibility, evaluation methodology, interpretability, reasoning, multi-agent systems, fairness
