@@ -8,6 +8,13 @@ related_publications: ram-elavazhagan-2026-drift-kernel
 github: https://github.com/gokulsrinaths/CVPR
 ---
 
+<div class="row justify-content-center">
+  <div class="col-sm-10 mt-3 mt-md-0">
+    <img src="{{ '/assets/img/cvpr2026_poster.jpg' | relative_url }}" class="img-fluid rounded z-depth-1" alt="Gokul Srinath Seetha Ram presenting The Drift Kernel poster at CVPR 2026 in Denver">
+  </div>
+</div>
+<div class="caption">Presenting The Drift Kernel at CVPR 2026, Denver, June 2026.</div>
+
 Give an image-editing diffusion model a null instruction such as "make no changes" and it should return the input untouched. It does not. We call this **No-Op Drift** and show it is a structural property of the models, not a prompting artifact.
 
 **What we did**
