@@ -71,7 +71,7 @@ layout: default
       <h2 class="acv-section" id="education">Education</h2>
       {% for e in cv.sections.Education %}
         <div class="acv-entry">
-          <div class="acv-date">{% include cv_date.liquid start=e.start_date end=e.end_date %}</div>
+          <div class="acv-date">{% include cv_date.liquid from=e.start_date to=e.end_date %}</div>
           <div class="acv-body">
             <p class="acv-title">{{ e.studyType }} in {{ e.area }}</p>
             <p class="acv-org">{% if e.url %}<a href="{{ e.url }}">{{ e.institution }}</a>{% else %}{{ e.institution }}{% endif %}{% if e.location %}, {{ e.location }}{% endif %}</p>
@@ -86,7 +86,7 @@ layout: default
       <h2 class="acv-section" id="experience">Experience</h2>
       {% for e in cv.sections.Experience %}
         <div class="acv-entry">
-          <div class="acv-date">{% include cv_date.liquid start=e.start_date end=e.end_date %}</div>
+          <div class="acv-date">{% include cv_date.liquid from=e.start_date to=e.end_date %}</div>
           <div class="acv-body">
             <p class="acv-title">{{ e.position }}</p>
             <p class="acv-org">{{ e.company }}{% if e.location %}, {{ e.location }}{% endif %}</p>
@@ -140,7 +140,7 @@ layout: default
       <h2 class="acv-section" id="awards">Awards</h2>
       {% for a in cv.sections.Awards %}
         <div class="acv-entry">
-          <div class="acv-date">{% include cv_date.liquid start=a.date %}</div>
+          <div class="acv-date">{% include cv_date.liquid from=a.date %}</div>
           <div class="acv-body">
             <p class="acv-title">{% if a.url %}<a href="{{ a.url }}">{{ a.title }}</a>{% else %}{{ a.title }}{% endif %}</p>
             <p class="acv-org">{{ a.awarder }}</p>

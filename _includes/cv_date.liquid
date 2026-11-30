@@ -1,15 +1,15 @@
-{%- comment -%} Formats start/end like "Aug 2023 – May 2025". Accepts YYYY, YYYY-MM, or "present". {%- endcomment -%}
+{%- comment -%} Formats from/to like "Aug 2023 – May 2025". Accepts YYYY, YYYY-MM, or "present". {%- endcomment -%}
 {%- assign months = "Jan,Feb,Mar,Apr,May,Jun,Jul,Aug,Sep,Oct,Nov,Dec" | split: "," -%}
-{%- assign s = include.start | append: "" -%}
-{%- assign e = include.end | append: "" -%}
-{%- capture start_txt -%}
-  {%- if s == "present" -%}Present
-  {%- elsif s contains "-" -%}{%- assign sp = s | split: "-" -%}{%- assign mi = sp[1] | plus: 0 | minus: 1 -%}{{ months[mi] }} {{ sp[0] }}
-  {%- else -%}{{ s }}{%- endif -%}
+{%- assign d_from = include.from | append: "" -%}
+{%- assign d_to = include.to | append: "" -%}
+{%- capture from_txt -%}
+  {%- if d_from == "present" -%}Present
+  {%- elsif d_from contains "-" -%}{%- assign sp = d_from | split: "-" -%}{%- assign mi = sp[1] | plus: 0 | minus: 1 -%}{{ months[mi] }} {{ sp[0] }}
+  {%- else -%}{{ d_from }}{%- endif -%}
 {%- endcapture -%}
-{%- capture end_txt -%}
-  {%- if e == "present" -%}Present
-  {%- elsif e contains "-" -%}{%- assign ep = e | split: "-" -%}{%- assign mi = ep[1] | plus: 0 | minus: 1 -%}{{ months[mi] }} {{ ep[0] }}
-  {%- else -%}{{ e }}{%- endif -%}
+{%- capture to_txt -%}
+  {%- if d_to == "present" -%}Present
+  {%- elsif d_to contains "-" -%}{%- assign ep = d_to | split: "-" -%}{%- assign mi = ep[1] | plus: 0 | minus: 1 -%}{{ months[mi] }} {{ ep[0] }}
+  {%- else -%}{{ d_to }}{%- endif -%}
 {%- endcapture -%}
-{{ start_txt | strip }}{% if e != "" and e != "nil" %} – {{ end_txt | strip }}{% endif %}
+{{ from_txt | strip }}{% if d_to != "" %} &ndash; {{ to_txt | strip }}{% endif %}
