@@ -201,6 +201,11 @@ cv:
         url: https://www.cpp.edu/cba/news/ai-for-a-better-future-cal-poly-pomona-hosts-transformative-hackathon-and-ai-fair.shtml
 
     Service:
+      - title: Reviewer, NeurIPS 2026 main track
+        date: 2026
+        awarder: Thirty-ninth Conference on Neural Information Processing Systems
+        url: https://neurips.cc/Conferences/2026/ProgramCommittee
+
       - title: Program Committee Member
         date: 2026-03
         awarder: HeaLing 2026, 1st Workshop on Linguistic Analysis for Health, co-located with EACL 2026
