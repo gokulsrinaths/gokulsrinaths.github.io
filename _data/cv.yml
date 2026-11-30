@@ -55,7 +55,7 @@ cv:
         highlights:
           - Ran weekly extraction-error reviews with a team that included a medical advisor, feeding directly into the Validity-Fidelity Gap study of representation drift in clinical structured extraction.
 
-      - company: University of Wyoming
+      - company: University of Wyoming, Department of Molecular Biology (Park Lab, Dr. Eunsook Park)
         position: Volunteer Research Software Developer
         location: Remote
         start_date: 2025-11
@@ -201,7 +201,7 @@ cv:
       - name: Effectors
         url: https://github.com/gokulsrinaths/Effectors
         start_date: 2025-11
-        summary: Structure-based effector discovery pipeline for a University of Wyoming research group. BLAST, TM-align, and ColabFold jobs run on the Medicine Bow HPC cluster through a hosted FastAPI job queue, with a Next.js interface for sequence, structure, and FASTA inputs.
+        summary: Structure-based effector discovery pipeline for Dr. Eunsook Park's lab in the Department of Molecular Biology, University of Wyoming. BLAST, TM-align, and ColabFold jobs run on the Medicine Bow HPC cluster through a hosted FastAPI job queue, with a Next.js interface for sequence, structure, and FASTA inputs.
 
       - name: Zero-to-Forecast and NL2TS-675
         url: https://github.com/gokulsrinaths/zero-to-forecast
