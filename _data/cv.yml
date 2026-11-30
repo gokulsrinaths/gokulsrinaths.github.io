@@ -24,6 +24,7 @@ cv:
       start_date: 2023-08
       end_date: 2025-05
       highlights:
+      - GPA 3.94 / 4.00.
       - 'Independent research on LLM evaluation and reliability: citation drift, structured-extraction robustness, consensus aggregation, and diffusion-model drift.'
       - Three first-author main-venue papers (CVPR, EMNLP, AACL Findings) grew out of this work.
     - institution: Vellore Institute of Technology, Chennai
