@@ -16,7 +16,7 @@ cv:
     - network: LinkedIn
       username: gokulsrinath
     - network: Google Scholar
-      username: 58FSgt8AAAAJ
+      username: -Z__h58AAAAJ
     - network: ORCID
       username: 0009-0008-2063-5739
 
@@ -37,7 +37,7 @@ cv:
         url: https://chennai.vit.ac.in/
         area: Computer Science and Engineering
         studyType: B.Tech
-        start_date: 2019-07 # TODO: confirm years
+        start_date: 2019-07
         end_date: 2023-05
 
     Experience:
@@ -51,17 +51,17 @@ cv:
       - company: Pareit
         position: Contract Engineer
         start_date: 2025-11
-        end_date: 2026-07 # TODO: confirm end month
+        end_date: 2026-07
         highlights:
           - Ran weekly extraction-error reviews with a team that included a medical advisor, feeding directly into the Validity-Fidelity Gap study of representation drift in clinical structured extraction.
 
       - company: University of Wyoming
-        position: "" # TODO: confirm title (listed on LinkedIn)
-        location: Laramie, WY
-        start_date: ""
+        position: Volunteer Software Developer
+        location: Laramie, WY (remote)
+        start_date: "" # TODO: dates
         end_date: ""
         highlights:
-          - "" # TODO
+          - Volunteered to help build an application for the group's effector database.
 
       - company: California State Polytechnic University, Pomona
         position: Research Assistant, Department of Computer Science
