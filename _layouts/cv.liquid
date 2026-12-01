@@ -3,7 +3,7 @@ layout: default
 ---
 {% comment %}
   Site-local override of the al_folio_cv layout: a classic academic CV rendered from _data/cv.yml.
-  Sections: Education, Experience, Publications (grouped), Projects, Awards, Service, Skills, Interests.
+  Sections: Education, Research/Industry Experience, Publications (grouped), Presentations, Teaching, Projects, Awards, Service, Skills, Interests.
 {% endcomment %}
 {% assign cv = site.data.cv.cv %}
 {% assign months = "Jan,Feb,Mar,Apr,May,Jun,Jul,Aug,Sep,Oct,Nov,Dec" | split: "," %}
@@ -81,29 +81,36 @@ layout: default
       {% endfor %}
     {% endif %}
 
-    {% comment %} ---------- Experience ---------- {% endcomment %}
-    {% if cv.sections.Experience %}
-      <h2 class="acv-section" id="experience">Experience</h2>
-      {% for e in cv.sections.Experience %}
-        <div class="acv-entry">
-          <div class="acv-date">{% include cv_date.liquid from=e.start_date to=e.end_date %}</div>
-          <div class="acv-body">
-            <p class="acv-title">{{ e.position }}</p>
-            <p class="acv-org">{{ e.company }}{% if e.location %}, {{ e.location }}{% endif %}</p>
-            {% if e.highlights %}<ul class="acv-list">{% for h in e.highlights %}<li>{{ h | markdownify | remove: '<p>' | remove: '</p>' }}</li>{% endfor %}</ul>{% endif %}
+    {% comment %} ---------- Experience-style sections ---------- {% endcomment %}
+    {% assign exp_names = "Research Experience|Industry Experience" | split: "|" %}
+    {% for sec in exp_names %}
+      {% assign items = cv.sections[sec] %}
+      {% if items %}
+        <h2 class="acv-section" id="{{ sec | slugify }}">{{ sec }}</h2>
+        {% for e in items %}
+          <div class="acv-entry">
+            <div class="acv-date">{% include cv_date.liquid from=e.start_date to=e.end_date %}</div>
+            <div class="acv-body">
+              <p class="acv-title">{{ e.position }}</p>
+              <p class="acv-org">{{ e.company }}{% if e.location %}, {{ e.location }}{% endif %}{% if e.supervisor %}. Supervisor: {{ e.supervisor }}{% endif %}</p>
+              {% if e.highlights %}<ul class="acv-list">{% for h in e.highlights %}<li>{{ h | markdownify | remove: '<p>' | remove: '</p>' }}</li>{% endfor %}</ul>{% endif %}
+            </div>
           </div>
-        </div>
-      {% endfor %}
-    {% endif %}
+        {% endfor %}
+      {% endif %}
+    {% endfor %}
 
     {% comment %} ---------- Publications ---------- {% endcomment %}
     {% if cv.sections.Publications %}
       <h2 class="acv-section" id="publications">Publications</h2>
       {% assign main = "" | split: "" %}
       {% assign other = "" | split: "" %}
+      {% assign review = "" | split: "" %}
       {% for p in cv.sections.Publications %}
         {% assign pub = p.publisher %}
-        {% if pub contains "Workshop" or pub contains "WASP" or pub contains "preprint" or pub contains "ASEE" or pub contains "PMLR" %}
+        {% if p.status == "under review" %}
+          {% assign review = review | push: p %}
+        {% elsif pub contains "Workshop" or pub contains "WASP" or pub contains "preprint" or pub contains "ASEE" or pub contains "PMLR" or pub contains "WCSE" %}
           {% assign other = other | push: p %}
         {% else %}
           {% assign main = main | push: p %}
@@ -122,7 +129,43 @@ layout: default
         <ol class="acv-pubs" start="{{ counter | plus: 1 }}">
           {% for p in other %}{% include cv_pub.liquid p=p %}{% endfor %}
         </ol>
+        {% assign counter = counter | plus: other.size %}
       {% endif %}
+      {% if review.size > 0 %}
+        <h3 class="acv-sub">Under review</h3>
+        <ol class="acv-pubs" start="{{ counter | plus: 1 }}">
+          {% for p in review %}{% include cv_pub.liquid p=p %}{% endfor %}
+        </ol>
+      {% endif %}
+    {% endif %}
+
+    {% comment %} ---------- Presentations ---------- {% endcomment %}
+    {% if cv.sections.Presentations %}
+      <h2 class="acv-section" id="presentations">Presentations</h2>
+      {% for t in cv.sections.Presentations %}
+        <div class="acv-entry">
+          <div class="acv-date">{% include cv_date.liquid from=t.date %}</div>
+          <div class="acv-body">
+            <p class="acv-title">{{ t.kind }}: {{ t.title }}</p>
+            <p class="acv-org">{{ t.venue }}</p>
+          </div>
+        </div>
+      {% endfor %}
+    {% endif %}
+
+    {% comment %} ---------- Teaching ---------- {% endcomment %}
+    {% if cv.sections.Teaching %}
+      <h2 class="acv-section" id="teaching">Teaching</h2>
+      {% for e in cv.sections.Teaching %}
+        <div class="acv-entry">
+          <div class="acv-date">{% include cv_date.liquid from=e.start_date to=e.end_date %}</div>
+          <div class="acv-body">
+            <p class="acv-title">{{ e.position }}</p>
+            <p class="acv-org">{{ e.company }}{% if e.location %}, {{ e.location }}{% endif %}{% if e.supervisor %}. Supervisor: {{ e.supervisor }}{% endif %}</p>
+            {% if e.highlights %}<ul class="acv-list">{% for h in e.highlights %}<li>{{ h | markdownify | remove: '<p>' | remove: '</p>' }}</li>{% endfor %}</ul>{% endif %}
+          </div>
+        </div>
+      {% endfor %}
     {% endif %}
 
     {% comment %} ---------- Projects ---------- {% endcomment %}

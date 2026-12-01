@@ -1,10 +1,10 @@
 cv:
   name: Gokul Srinath Seetha Ram
-  label: Founding Engineer, Cardinal LifeCare Consulting. M.S. Computer Science, Cal Poly Pomona (2025). Prospective PhD student, fall 2027.
+  label: AI researcher. M.S. Computer Science, Cal Poly Pomona (2025, GPA 3.94). Founding Engineer, Cardinal LifeCare Consulting. Prospective PhD student, fall 2027.
   email: s.gokulsrinath@gmail.com
   location: Pomona, California
   image: ''
-  summary: 'Researcher on reliability failures in generative models, with a focus on drift: the ways models look right while quietly being wrong. First-author papers at CVPR 2026, EMNLP 2026, and Findings of IJCNLP-AACL 2026, four NeurIPS 2025 workshop papers, and a released benchmark for each study (NoOp-Bench, NL2TS-675, CitationDrift-16K). Reviewer for NeurIPS 2026.'
+  summary: 'Researcher on reliability failures in generative models, with a focus on drift: the ways models look right while quietly being wrong. First-author papers at CVPR 2026, EMNLP 2026, and Findings of IJCNLP-AACL 2026, four NeurIPS 2025 workshop papers, two CVPR 2027 submissions under review, and a released benchmark for each study (NoOp-Bench, NL2TS-675, CitationDrift-16K). Reviewer for NeurIPS 2026 and four workshops at NeurIPS, WACV, and EACL.'
   social_networks:
   - network: GitHub
     username: gokulsrinaths
@@ -25,8 +25,6 @@ cv:
       end_date: 2025-05
       highlights:
       - GPA 3.94 / 4.00.
-      - 'Independent research on LLM evaluation and reliability: citation drift, structured-extraction robustness, consensus aggregation, and diffusion-model drift.'
-      - Three first-author main-venue papers (CVPR, EMNLP, AACL Findings) grew out of this work.
     - institution: Vellore Institute of Technology, Chennai
       location: Chennai, India
       url: https://chennai.vit.ac.in/
@@ -34,42 +32,96 @@ cv:
       studyType: B.Tech
       start_date: 2019-07
       end_date: 2023-05
-    Experience:
+      highlights:
+      - GPA 8.22 / 10.00 (WES equivalent 3.87 / 4.00).
+    Research Experience:
+    - company: Independent research
+      position: Independent AI Researcher
+      location: Remote
+      start_date: 2025-08
+      end_date: present
+      highlights:
+      - Self-directed research on representation drift, invariance, and reliability in generative AI systems across vision and language.
+      - 'Controlled experimental frameworks and benchmarks that characterize unintended model behavior under constrained instructions: NoOp-Bench (CVPR 2026), Consensus Drift (EMNLP 2026), the Validity-Fidelity Gap (AACL Findings 2026), and CitationDrift-16K.'
+    - company: University of Wyoming, Department of Molecular Biology (Park Lab)
+      position: Research Assistant, Computational Biology and AI
+      location: Laramie, WY (remote)
+      supervisor: Dr. Eunsook Park
+      start_date: 2025-11
+      end_date: present
+      highlights:
+      - Independently designed and implemented an end-to-end effector discovery platform integrating BLAST, TM-align, and AlphaFold (ColabFold) with Slurm workflows on the Medicine Bow HPC cluster, including monitoring, failure recovery, and documentation.
+      - Built the hosted job system (FastAPI, SQLite-backed worker, per-job tokens, rate limiting) and a Next.js interface for sequence, PDB/CIF structure, and batch FASTA inputs.
+    - company: YuCCA Lab, Department of Electrical Engineering, University of California, Merced
+      position: Research Assistant
+      location: Merced, CA (remote)
+      supervisor: Dr. Xiaofan Yu
+      start_date: 2025-07
+      end_date: 2025-08
+      highlights:
+      - Conducted literature surveys of NeurIPS papers on AI for agriculture and led weekly discussions on them with the group.
+    - company: Department of Computer Science, Cal Poly Pomona
+      position: Graduate Researcher
+      location: Pomona, CA
+      supervisor: Dr. Lan Yang
+      start_date: 2025-03
+      end_date: 2025-06
+      highlights:
+      - 'Led NeuroPulse (WCSE 2025, first and corresponding author): a Streamlit platform that analyzes Reddit posts for psychological risk with a fine-tuned DistilBERT model, BERTopic topic modeling, logistic regression, and SHAP explanations.'
+    - company: NSF-funded project, College of Engineering, Cal Poly Pomona
+      position: Research Assistant
+      location: Pomona, CA
+      supervisor: Dr. Sunai Kim
+      start_date: 2024-08
+      end_date: 2025-06
+      highlights:
+      - Built an AI-assisted grading system for undergraduate civil engineering coursework; graded student work and ran course quizzes in Canvas.
+    - company: Autonomous Systems Lab, College of Engineering, Cal Poly Pomona
+      position: Research Assistant
+      location: Pomona, CA
+      supervisor: Dr. Behnam Bahr
+      start_date: 2024-05
+      end_date: 2025-02
+      highlights:
+      - 'Built AutoCPP, a campus ride-sharing system for Cal Poly Pomona''s autonomous vehicle: ROS2 backend (YOLO object detection, GPS navigation, path planning) and a React Native/TypeScript rider app.'
+      - Co-authored and presented "Toward Equitable Autonomous Vehicle Deployment" at ASEE PSW 2025.
+    Industry Experience:
     - company: Cardinal LifeCare Consulting
       position: Founding Engineer
-      location: Remote
+      location: Pittsburgh, PA (remote)
       start_date: 2026-09
       end_date: present
       highlights:
-      - First engineering hire. Own architecture, implementation, and launch of an ADHD study and focus app, shipping January 2027.
-      - Translate clinical guidance from the founding team into product behavior and evaluation criteria.
-    - company: Pareit
-      position: Contract Engineer, Clinical AI
-      location: Remote
+      - Lead engineering and product development for an ADHD-focused learning platform designed to support students with attention, memory, and classroom recall.
+      - Design and implement AI-assisted learning workflows, including in-class recall and personalized feedback features, while developing the underlying application architecture.
+    - company: PareIT
+      position: Applied AI Engineer
+      location: Santa Monica, CA (remote)
       start_date: 2025-11
       end_date: 2026-07
       highlights:
-      - Built and maintained LLM structured-extraction pipelines over clinical documents.
-      - Ran weekly extraction-error reviews with a medical advisor. The recurring failure pattern (valid JSON, wrong content) became the Validity-Fidelity Gap study published at Findings of IJCNLP-AACL 2026.
-    - company: University of Wyoming, Department of Molecular Biology (Park Lab, Dr. Eunsook Park)
-      position: Volunteer Research Software Developer
-      location: Remote
-      start_date: 2025-11
-      end_date: present
-      highlights:
-      - Built a structure-based effector discovery pipeline (BLAST, TM-align, AlphaFold via ColabFold) that classifies protein sequences and structures as known, structurally similar, or novel effectors against 470 curated structures.
-      - Designed the hosted job system (FastAPI, SQLite-backed worker, per-job tokens, rate limiting) that submits jobs over SSH to the Medicine Bow HPC cluster through Slurm, with GPU structure prediction for novel sequences.
-      - Shipped a Next.js interface for sequence, PDB/CIF structure, and batch FASTA inputs, plus Linux deployment templates and tests.
-    - company: California State Polytechnic University, Pomona
-      position: Graduate Researcher, Department of Computer Science
-      location: Pomona, CA
-      start_date: 2023-08
-      end_date: 2025-05
-      highlights:
-      - Designed and ran LLM evaluation studies across the LLaMA-3.1, LLaMA-3.3, LLaMA-4, Qwen2.5, and GPT-4.1 model families, with multi-seed runs and bootstrap confidence intervals.
-      - Built and released the NL2TS-675 benchmark, NoOp-Bench (10,000 inputs), CitationDrift-16K, and the Zero-to-Forecast cross-modal ensemble.
-      - Co-authored an ASEE 2025 paper on equitable autonomous-vehicle deployment with the campus autonomous-vehicle lab.
+      - Built an end-to-end LLM pipeline that processes 500-plus-page medical records in about 8 minutes at about $0.54 per document, 10x to 50x lower cost per page than the legacy pipeline.
+      - Designed an asynchronous, multi-pass extraction and validation architecture reaching 84 to 85 percent accuracy against 70B reference models.
+      - Shipped it to production for 1,000-plus concurrent users with monitoring, logging, and failure recovery.
+      - The recurring extraction failure pattern (valid JSON, wrong content) became the Validity-Fidelity Gap study at Findings of IJCNLP-AACL 2026.
     Publications:
+    - title: 'Zero Image Benefit Does Not Mean the Image Is Ignored: A Controlled Shortcut Study in Medical Visual Question Answering'
+      authors:
+      - Gokul Srinath Seetha Ram
+      - Adinath Madhavrao Dukre
+      - Rashmi Elavazhagan
+      - Imran Razzak
+      publisher: Under review at CVPR 2027
+      releaseDate: 2026-11
+      status: under review
+    - title: 'Ego-Motion Confidence Inversion: When Temporal Agreement Misranks Sensor-Attached Occlusions'
+      authors:
+      - Gokul Srinath Seetha Ram
+      - Rashmi Elavazhagan
+      - Dwarikanath Mahapatra
+      publisher: Under review at CVPR 2027
+      releaseDate: 2026-11
+      status: under review
     - title: 'The Validity-Fidelity Gap: A Controlled Study of Representation Drift in Structured Extraction Under Redundant Contexts'
       authors:
       - Gokul Srinath Seetha Ram
@@ -101,6 +153,17 @@ cv:
       publisher: 1st International Workshop on Emerging AI Technologies for Music (EAIM 2026), PMLR 303:1-13
       releaseDate: 2026-01
       url: https://proceedings.mlr.press/v303/ram26a.html
+    - title: 'When AI Can''t Reproduce the Planet: Reproducibility Drift in Environmental AI Systems'
+      authors:
+      - Gokul Srinath Seetha Ram
+      publisher: AAAI 2026 Workshop on AI for Environmental Science (AI4ES), oral presentation
+      releaseDate: 2026-01
+    - title: 'The Shadow Index: Quantifying Latent Moral Personas Across Large Language Models'
+      authors:
+      - Gokul Srinath Seetha Ram
+      publisher: AAAI 2026 4th Deployable AI Workshop (DAI 2026), poster
+      releaseDate: 2026-01
+      url: https://sites.google.com/view/dai-2026/
     - title: 'When AI Cannot Reproduce Itself: Citation Drift as a Reproducibility Failure in Scientific LLMs'
       authors:
       - Gokul Srinath Seetha Ram
@@ -138,6 +201,13 @@ cv:
       publisher: NeurIPS 2025 Workshop on Structured Probabilistic Inference and Generative Modeling
       releaseDate: 2025-12
       url: https://neurips.cc/virtual/2025/125435
+    - title: 'NeuroPulse: Transformer-Based Sentiment and Topic Modeling for Psychological Risk Assessment'
+      authors:
+      - Gokul Srinath Seetha Ram
+      - Rashmi Elavazhagan
+      - Lan Yang
+      publisher: 15th International Workshop on Computer Science and Engineering (WCSE 2025)
+      releaseDate: 2025-06
     - title: 'Waymo''s AI and Robotic Architecture: A Deep Dive with Novel Prediction Enhancements'
       authors:
       - Gokul Srinath Seetha Ram
@@ -147,13 +217,31 @@ cv:
       url: https://doi.org/10.36227/techrxiv.174742706.68651162/v1
     - title: Toward Equitable Autonomous Vehicle Deployment
       authors:
-      - Gokul Srinath Seetha Ram
       - Shreyas Chaudhary
       - Behnam Bahr
+      - Gokul Srinath Seetha Ram
       publisher: 2025 ASEE Pacific Southwest Conference Proceedings
       releaseDate: 2025-04
       doi: 10.18260/1-2--55195
       url: https://peer.asee.org/toward-equitable-autonomous-vehicle-deployment
+    Presentations:
+    - title: 'The Drift Kernel: Why Diffusion Models Change Even When Told Not To'
+      kind: Poster
+      venue: CVPR 2026, Denver, CO (in person)
+      date: 2026-06
+    - title: Toward Equitable Autonomous Vehicle Deployment
+      kind: Paper presentation
+      venue: ASEE Pacific Southwest Section Conference 2025, Cal Poly Pomona (in person)
+      date: 2025-04
+    Teaching:
+    - company: Department of Computer Science, Cal Poly Pomona
+      position: Undergraduate Course Grader
+      location: Pomona, CA
+      supervisor: Dr. Lan Yang
+      start_date: 2024-08
+      end_date: 2025-05
+      highlights:
+      - Graded assignments, projects, and exams for CS 4080 (Concepts of Programming Languages) and CS 2520 (Python for Programmers).
     Projects:
     - name: NoOp-Bench and the Drift Kernel
       url: https://github.com/gokulsrinaths/CVPR
@@ -171,6 +259,12 @@ cv:
       url: https://github.com/gokulsrinaths/Effectors
       start_date: 2025-11
       summary: 'Structure-based effector discovery pipeline for Dr. Eunsook Park''s lab, University of Wyoming: BLAST, TM-align, and ColabFold jobs on the Medicine Bow HPC cluster behind a hosted FastAPI job queue and Next.js interface.'
+    - name: ScreenSense
+      start_date: '2026'
+      summary: 'Voice-first screen interaction agent: a real-time multimodal Chrome agent that captures the screen, listens, and responds with low-latency streaming voice. Best Project Built with ElevenLabs, Treeline Hacks.'
+    - name: Lark
+      start_date: '2026'
+      summary: 'Action-oriented AI chat interface: an MCP-based orchestration system that turns chat into real-world actions, including calls, media, and messaging. Top 15, YC x Manufact MCP Hackathon.'
     - name: Nexus
       url: https://github.com/rashmi-star/claude-hackathon
       start_date: '2026'
@@ -184,26 +278,51 @@ cv:
       start_date: 2025-05
       summary: AI firewall for OTP scam prevention. Third place, Future of Business track, Cal Poly Pomona AI for a Better Future Hackathon 2025.
     Awards:
+    - title: CVPR 2026 Broadening Participation Scholarship
+      date: 2026-04
+      awarder: IEEE/CVF Conference on Computer Vision and Pattern Recognition
+      summary: Conference registration support and travel funding.
+    - title: '2nd Place, ElevenHacks Hack #3 (Replit)'
+      date: 2026-04
+      awarder: ElevenLabs
+      summary: Voice-powered conversational AI application.
+    - title: '3rd Place, ElevenHacks Hack #6 (Zed)'
+      date: 2026-04
+      awarder: ElevenLabs
+      summary: AI-generated immersive audio storytelling game.
+    - title: Best Project Built with ElevenLabs, Treeline Hacks
+      date: '2026'
+      awarder: Treeline Hacks
+      summary: ScreenSense, a voice-first screen interaction agent.
+    - title: Top 15, YC x Manufact MCP Hackathon
+      date: '2026'
+      awarder: Y Combinator and Manufact
+      summary: Lark, an action-oriented AI chat interface built on MCP.
     - title: 3rd Place, Caltech Longevity Hackathon
       date: 2025-05
       awarder: Caltech Longevity Club (first edition)
-      summary: AI Medical Analyst, a weekend build that extracts text from medical PDFs and images and returns a structured summary, abnormal-value flags, and related PubMed titles. Top three of 60-plus participants.
+      summary: 'MedGuide AI, a weekend build for AI-assisted medical records management: extracts text from medical PDFs and images and returns a structured summary, abnormal-value flags, and related PubMed titles. Top three of 60-plus participants.'
       url: https://medium.com/@viandove/organizing-a-longevity-hackathon-at-caltech-as-a-20-y-o-sophomore-neuroscientist-cbfe56e07858
-    - title: 3rd Place, Future of Business track
-      date: 2025-05
+    - title: 3rd Place, Avanade AI Hackathon 2025 (Future of Business track)
+      date: 2025-04
       awarder: Cal Poly Pomona AI for a Better Future Fair and Hackathon 2025, sponsored by Avanade and Databricks
       summary: OptiShield AI, an AI-powered firewall for OTP scam prevention, with Rashmi Elavazhagan and Shreyas Chaudhary (Team Trio). 239 students, 51 teams.
       url: https://www.cpp.edu/cba/news/ai-for-a-better-future-cal-poly-pomona-hosts-transformative-hackathon-and-ai-fair.shtml
     Service:
-    - bullet: Reviewer, [NeurIPS 2026](https://neurips.cc/Conferences/2026/ProgramCommittee) main track.
-    - bullet: Program Committee Member, [HeaLing 2026](https://healing-workshop.github.io/), 1st Workshop on Linguistic Analysis for Health, co-located with EACL 2026.
+    - bullet: Reviewer, [NeurIPS 2026](https://neurips.cc/Conferences/2026/ProgramCommittee) main conference.
+    - bullet: Reviewer, 5th Workshop on Large Language and Vision Models for Autonomous Driving (LLVM-AD), WACV 2026.
+    - bullet: Reviewer, 1st Workshop on Linguistic Analysis for Health ([HeaLing](https://healing-workshop.github.io/)), EACL 2026.
+    - bullet: Reviewer, DynaFront Workshop, NeurIPS 2025.
+    - bullet: Reviewer, 3rd Workshop on Regulatable ML, NeurIPS 2025.
     Skills:
+    - name: Programming
+      keywords: Python, TypeScript, JavaScript, SQL
+    - name: ML and frameworks
+      keywords: PyTorch, Hugging Face Transformers and Diffusers, LangChain, LLaMA, Qwen, GPT and Claude APIs, Stable Diffusion, scikit-learn
     - name: Research
-      keywords: LLM evaluation and benchmarking, reliability and drift measurement, structured extraction, diffusion models, time-series forecasting, multi-agent systems, experimental design with bootstrap confidence intervals
-    - name: Machine learning stack
-      keywords: PyTorch, Hugging Face Transformers and Diffusers, LLaMA, Qwen, GPT and Claude APIs, Stable Diffusion, scikit-learn
-    - name: Engineering
-      keywords: Python, TypeScript, JavaScript, FastAPI, Next.js, Supabase, Postgres, SQLite, Slurm and HPC job submission, Git, Linux
+      keywords: Evaluation framework design, benchmark development, reliability and drift measurement, LLM pipelines, RAG, OCR and document AI, experimental design with bootstrap confidence intervals
+    - name: Systems
+      keywords: FastAPI, Docker, CI/CD, multi-agent orchestration, React and Next.js, Supabase, Postgres, ROS2, Slurm and HPC job submission, Linux
     Interests:
     - name: Research interests
       keywords: Trustworthy generative AI, LLM reliability and reproducibility, evaluation methodology, interpretability, reasoning, multi-agent systems, fairness
